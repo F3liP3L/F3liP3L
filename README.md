@@ -70,7 +70,7 @@
 ---
 
 <p align="center">
-  <sub>Last updated: [🗓️ Nov 2026]</sub>
+  <sub>Last updated: [🗓️ Dec 2026]</sub>
 </p>
 
 <p align="center">
